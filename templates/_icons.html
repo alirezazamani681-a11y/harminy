@@ -1,0 +1,64 @@
+{% macro icon(name) -%}
+{%- if name == 'espresso' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <g class="steam-g">
+    <path class="steam-p" d="M26 14c-3-4 3-7 0-11"/>
+    <path class="steam-p" d="M33 14c-3-4 3-7 0-11"/>
+    <path class="steam-p" d="M40 14c-3-4 3-7 0-11"/>
+  </g>
+  <path class="cup-b" d="M14 24h32v12a14 14 0 0 1-14 14h-4a14 14 0 0 1-14-14Z"/>
+  <path class="cup-h" d="M46 28h4a6 6 0 0 1 0 12h-4"/>
+  <path class="saucer" d="M10 54h44"/>
+  <path class="bean-line" d="M28 34c2-3 6-3 8 0"/>
+</svg>
+{%- elif name == 'tea' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <g class="steam-g">
+    <path class="steam-p" d="M24 12c-3-4 3-7 0-11"/>
+    <path class="steam-p" d="M34 12c-3-4 3-7 0-11"/>
+  </g>
+  <path class="cup-b" d="M14 24h32v10a16 16 0 0 1-16 16 16 16 0 0 1-16-16Z"/>
+  <path class="cup-h" d="M46 28h4a6 6 0 0 1 0 12h-4"/>
+  <path class="saucer" d="M12 54h40"/>
+  <path class="leaf" d="M30 34c4-2 7 0 8 4-4 1-7 0-8-4Z"/>
+</svg>
+{%- elif name == 'cold' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <rect class="cup-b" x="16" y="18" width="28" height="34" rx="6"/>
+  <path class="straw" d="M42 12l6 6-14 14"/>
+  <rect class="ice" x="20" y="24" width="8" height="8" rx="2"/>
+  <rect class="ice" x="30" y="30" width="8" height="8" rx="2"/>
+  <path class="bubble" d="M24 44a2 2 0 1 0 4 0"/>
+  <path class="bubble" d="M34 42a2 2 0 1 0 4 0"/>
+</svg>
+{%- elif name == 'dessert' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <path class="cup-b" d="M16 26h32l-4 24H20Z"/>
+  <path class="saucer" d="M12 54h40"/>
+  <path class="cream" d="M22 26c2-8 18-8 20 0"/>
+  <path class="cherry" d="M32 14a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/>
+  <path class="bean-line" d="M26 38h12"/>
+</svg>
+{%- elif name == 'mint' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <path class="leaf-stem" d="M32 56V22"/>
+  <path class="leaf" d="M32 34c-10 0-16-6-16-14 10 0 16 6 16 14Z"/>
+  <path class="leaf" d="M32 42c10 0 16-6 16-14-10 0-16 6-16 14Z"/>
+</svg>
+{%- elif name == 'chocolate' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <rect class="cup-b" x="16" y="18" width="32" height="32" rx="4"/>
+  <path class="bean-line" d="M16 34h32M32 18v32"/>
+</svg>
+{%- elif name == 'spark' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <path class="spark" d="M32 8l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/>
+</svg>
+{%- elif name == 'cup' -%}
+<svg class="cafe-svg" viewBox="0 0 64 64" aria-hidden="true">
+  <path class="cup-b" d="M16 24h32v10a16 16 0 0 1-16 16 16 16 0 0 1-16-16Z"/>
+  <path class="cup-h" d="M48 28h4a6 6 0 0 1 0 12h-4"/>
+  <path class="saucer" d="M12 54h40"/>
+</svg>
+{%- endif -%}
+{%- endmacro %}
